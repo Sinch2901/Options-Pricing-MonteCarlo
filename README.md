@@ -36,5 +36,7 @@ S = 100, K = 100, T = 1 year, r = 5%, sigma = 20%
 - Only a European call was priced; American options and exotics need other methods.
 
 ## How to run
+```bash
 pip install -r requirements.txt
 jupyter notebook options.ipynb
+```
