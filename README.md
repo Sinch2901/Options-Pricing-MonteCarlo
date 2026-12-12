@@ -1,4 +1,5 @@
-# Options Pricing: Black-Scholes vs Monte Carlo
+# Options Pricing: Black-Scholes vs Monte Carlo [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sinch2901/Options-Pricing-MonteCarlo/blob/main/options.ipynb)
+
 
 ## Question
 Does Monte Carlo simulation converge to the Black-Scholes price of a European call option, and how do the Greeks behave as spot price and time to expiry change?
