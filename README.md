@@ -12,7 +12,7 @@ S = 100, K = 100, T = 1 year, r = 5%, sigma = 20%
 - Closed-form Greeks (delta, gamma, vega, theta, rho), verified against finite differences
 - Plots of option price and Greeks against spot price and time
 
-## Results
+## Results obtained
 | Method | Call price |
 |---|---|
 | Black-Scholes | 10.4506 |
@@ -27,7 +27,7 @@ S = 100, K = 100, T = 1 year, r = 5%, sigma = 20%
 ![Gamma vs spot](plots/gamma_vs_spot.png)
 ![Delta vs spot](plots/delta_vs_spot.png)
 
-## What I learned
+## I learnt
 - Greeks are largest near the strike and change fastest close to expiry, which makes hedging at-the-money options near expiry hard.
 - Monte Carlo error shrinks like 1/√n, so reaching a given accuracy takes many paths.
 
@@ -35,7 +35,7 @@ S = 100, K = 100, T = 1 year, r = 5%, sigma = 20%
 - Black-Scholes assumes constant volatility, no jumps, no dividends and continuous trading. Real markets violate all of these (e.g. the volatility smile).
 - Only a European call was priced; American options and exotics need other methods.
 
-## How to run
+## To run
 ```bash
 pip install -r requirements.txt
 jupyter notebook options.ipynb
